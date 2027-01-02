@@ -1,7 +1,7 @@
 {
- "aggiornato": "2027-01-01T13:23:04+00:00",
+ "aggiornato": "2027-01-02T11:55:25+00:00",
  "fonti": {
-  "LinkedIn": "ok 27",
+  "LinkedIn": "ok 26",
   "Indeed": "ok 5",
   "ClicLavoro Veneto": "ok 37",
   "Subito": "ok 182"
@@ -120,22 +120,6 @@
    "punteggio_ai": true
   },
   {
-   "titolo": "Back Office Ufficio Acquisti settore Ittico",
-   "azienda": "Gruppo Unicomm Spa",
-   "luogo": "Marcon, VEN, Italy",
-   "url": "https://it.indeed.com/viewjob?jk=7e65006d42fc23d2",
-   "data": "2026-12-02",
-   "fonte": "Indeed",
-   "testo": "**Descrizione del lavoro**\n--------------------------\n\nGruppo **Unicomm**, operante nel settore della GDO con le insegne Famila, Mega, Super A&O, Emisfero, Cash&Carry, ricerca per la propria **piattaforma Ittica** con sede a **Marcon (VE)** una risorsa da inserire all’interno dell’ufficio con il ruolo di Back Office Ufficio Acquisti\n\nAll'interno dell'ufficio la persona avrà modo di supportare i Buyer nella gestione delle seguenti attività:\n\n* Supervisione ordini merceologici\n* Monitoraggio degli indici di rotazione e livello di servizio\n* Controllo qualità e freschezza\n* Controllo ed inserimento bolle\n* Verifica flussi di merce e attività di segreteria generale\n* Relazioni con il personale di negozio/ispettori vendita e fornitori esterni\n\nIl profilo ideale è quello di un/a giovane neolaureato/a che abbia un reale interesse e forte motivazione ad intraprendere un percorso professionale di crescita all’interno dell’area Commerciale/Acquisti con predilezione ed interesse per la materia ittica.\n\nValutiamo, eventualmente, anche profili con una maggiore seniority (massimo 1/2 anni) purché provengano dal settore GDO/Retail e siano in possesso di competenze tecniche legate al mondo dei prodotti ittici\n\n**Requisiti:**\n\n* Laurea Triennale/Magistrale in materie Economiche o Scienze e Cultura della Gastronomia\n* Ottime conoscenze Excel e pacchetto Office\n* Gradita esperienza nell’utilizzo di software di codifica articoli\n* Proattività e spiccate doti di Problem Solving\n\n**Cosa offriamo**",
-   "id": "backofficeufficioacquistisettoreittico|gruppounicommspa|marcon",
-   "prima_vista": "2026-12-03",
-   "protette": false,
-   "punteggio": 85,
-   "motivo": "Back office acquisti corrisponde esattamente alle tue competenze di gestione ordini e forniture.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
    "titolo": "SEGRETARIA/O - TREVISO (CATEGORIE PROTETTE L.68/99)",
    "azienda": "Direzione Lavoro S.p.A.",
    "luogo": "Treviso, Veneto, Italy",
@@ -164,22 +148,6 @@
    "protette": false,
    "punteggio": 85,
    "motivo": "Buyer & Logistics è perfetto per la tua esperienza in acquisti e gestione forniture.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
-   "titolo": "IMPIEGATO/A AMMINISTRATIVO/A DEL PERSONALE",
-   "azienda": "MAW",
-   "luogo": "San Biagio di Callalta, Veneto, Italy",
-   "url": "https://www.linkedin.com/jobs/view/4495197426",
-   "data": "2026-12-02",
-   "fonte": "LinkedIn",
-   "testo": "MAW S.p.A. Divisione Search & Selection, Polo di Treviso, ricerca per conto di una nostra azienda cliente, ricerchiamo un/una Impiegato/a Amministrativo/a del Personale da inserire all'interno dell'ufficio Risorse Umane.\n 🔹 La figura inserita si occuperà di: \n Gestione presenze, assenze, trasferte, malattie e permessi del personale\n Inserimento dati su gestionale per l'elaborazione dei cedolini paga da trasmettere al consulente del lavoro\n Predisposizione della documentazione relativa ad assunzioni, proroghe e cessazioni\n Gestione delle comunicazioni obbligatorie (UNILAV) e dei rapporti con gli enti previdenziali\n Organizzazione delle visite mediche e monitoraggio delle scadenze di idoneità del personale\n Archiviazione documentale e aggiornamento delle anagrafiche dipendenti\n 🔹 Requisiti richiesti \n ✅ Diploma di Ragioneria e/o Laurea in ambito Economico o Giuridico e/o diploma in ambito analogo\n ✅ Esperienza pregressa nel ruolo di almeno 5 anni\n ✅ Buona conoscenza del pacchetto Office e dei principali software gestionali\n 📍 Sede di lavoro: San Biagio di Callalta (TV)\n ⏰ Orario: Full Time\n 📄 Tipologia contrattuale: Assunzione diretta presso l'azienda cliente. Inquadramento e retribuzione saranno valutati in sede di incontro e comunque commisurati all’esperienza maturata\n RAL: dai 35.000€ ai 40.000€\n L’annuncio è rivolto ad ambo i sessi (D.lgs n. 198/2006) e nel rispetto di quanto disposto dall’art. 10 del D.Lgs n. 276/2003. I candidati sono invitati a leggere l’informativa sul",
-   "id": "impiegatoaamministrativoadelpersonale|maw|sanbiagiodicallalta",
-   "prima_vista": "2026-12-05",
-   "protette": false,
-   "punteggio": 85,
-   "motivo": "Gestione amministrativa del personale è perfetta per la tua esperienza.",
    "richiede_inglese": false,
    "punteggio_ai": true
   },
@@ -520,22 +488,6 @@
    "punteggio_ai": true
   },
   {
-   "titolo": "Receptionist Front Office",
-   "azienda": "Biasuzzi Srl",
-   "luogo": "Quarto d’Altino, VEN, Italy",
-   "url": "https://it.indeed.com/viewjob?jk=eae62b248b994727",
-   "data": "2026-12-02",
-   "fonte": "Indeed",
-   "testo": "Per conto di una primaria e solida realtà attiva nella gestione di villaggi turistici e campeggi, si ricerca una figura di Receptionist da inserire presso The Venice Country Village, nuova struttura 3/4 stelle di recente apertura a Quarto d’Altino (VE).\n\nL’azienda opera in un contesto strutturato, orientato alla qualità del servizio e allo sviluppo di strutture ricettive di alto livello.\n\n**La posizione**\n\nRicerchiamo una figura con esperienza nel campo del front office di strutture ricettive, in grado di interfacciarsi con il cliente e di gestire la vendita telefonica o via posta elettronica degli alloggi del villaggio.\n\n**Responsabilità principali**\n\n* Accoglienza e registrazione clienti del villaggio turistico\n* Gestione cassa e pagamenti\n* Invio preventivi e risposta alle richieste telefoniche ed elettroniche\n\n**Requisiti**\n\n* Esperienza consolidata in ambito turistico\n* Precisione, affidabilità e senso di responsabilità\n* Buone capacità organizzative e attitudine al lavoro strutturato\n* Conoscenza dei principali strumenti informatici e dimestichezza all'uso di gestionali per strutture ricettive\n* Conoscenza di lingue straniere (inglese B2, gradita la conoscenza del tedesco o di altre lingue utilizzate in ambito turistico)\n\n**Offerta**\n\n* Contratto full time a tempo determinato, con prospettiva di rinnovo a tempo indeterminato dopo un anno\n* Orario giornaliero da lunedì a domenica, con un giorno libero infrasettimanale\n* Inserimento in una realtà solida e in sviluppo, all",
-   "id": "receptionistfrontoffice|biasuzzisrl|quartodaltino",
-   "prima_vista": "2026-12-03",
-   "protette": false,
-   "punteggio": 80,
-   "motivo": "Receptionist front office richiede gestione clienti, perfetto per la tua esperienza di front/back office.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
    "titolo": "Sales & Customer Relations Specialist",
    "azienda": "HL IMMOBILIARE",
    "luogo": "Treviso, Veneto, Italy",
@@ -804,22 +756,6 @@
    "protette": false,
    "punteggio": 70,
    "motivo": "Gestione centralino e agenda è affine alla tua esperienza amministrativa.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
-   "titolo": "ADDETTO/A UFFICIO RICEZIONE E SPEDIZIONE",
-   "azienda": "",
-   "luogo": "Ponzano Veneto (TV)",
-   "url": "https://www.subito.it/offerte-lavoro/addetto-a-ufficio-ricezione-e-spedizione-treviso-670541019.htm",
-   "data": "2026-12-02",
-   "fonte": "Subito",
-   "testo": "ADDETTO/A UFFICIO RICEZIONE E SPEDIZIONE\nLa figura professionale ricercata, inserita all'interno dell'ufficio ricezione e spedizione, si occuperà della gestione documentale e amministrativa dei flussi di magazzino, del controllo della merce in entrata e in uscita e delle attività di reception.\nJob Description:\nIn particolare, la risorsa dovrà svolgere le seguenti attività:\nGestione del carico e scarico contabile del magazzino, relativamente al ricevimento dei materiali dai fornitori, alle spedizioni in conto lavoro e ai clienti e ai trasferimenti interni;\nVerifica della presenza dei certificati relativi al materiale in ingresso, caricamento a sistema e archiviazione della documentazione;\nEmissione dei documenti di accompagnamento della merce in uscita (DDT di vendita, trasferimento, conto lavoro, certificati ecc.);\nControllo del peso dei mezzi in ingresso e in uscita;\nAggiornamento dei registri relativi al conto lavoro passivo e attivo e al conto deposito dei prodotti;\nGestione dell'attività di reception, con registrazione dei visitatori in ingresso e in uscita, nel rispetto delle procedure aziendali.\nSkills & Experience: I requisiti fondamentali per lo svolgimento del ruolo sono:\nDiploma di scuola secondaria superiore;\nBuone capacità organizzative e precisione;\nBuona dimestichezza con gli strumenti informatici;\nAttitudine al lavoro in team e predisposizione all'apprendimento.\nSi valutano anche candidati alla prima esperienza lavorativa, motivati a intraprendere un percorso p",
-   "id": "https://www.subito.it/offerte-lavoro/addetto-a-ufficio-ricezione-e-spedizione-treviso-670541019.htm",
-   "prima_vista": "2026-12-04",
-   "protette": false,
-   "punteggio": 70,
-   "motivo": "Gestione reception e spedizioni è affine al tuo ruolo di front/back office.",
    "richiede_inglese": false,
    "punteggio_ai": true
   },
@@ -2648,22 +2584,6 @@
    "punteggio_ai": true
   },
   {
-   "titolo": "Business Developer Retail & Merchandising",
-   "azienda": "Pixartprinting - a Cimpress Company",
-   "luogo": "Quarto d’Altino, Veneto, Italy",
-   "url": "https://www.linkedin.com/jobs/view/4497812449",
-   "data": "2026-12-02",
-   "fonte": "LinkedIn",
-   "testo": "",
-   "id": "businessdeveloperretailmerchandising|pixartprintingacimpresscompany|quartodaltino",
-   "prima_vista": "2026-12-04",
-   "protette": false,
-   "punteggio": 45,
-   "motivo": "Sviluppo commerciale retail è parzialmente affine, ma richiede competenze di vendita esterna.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
    "titolo": "Sell Out Development",
    "azienda": "Hostess & Promoter®",
    "luogo": "Treviso, Veneto, Italy",
@@ -2757,22 +2677,6 @@
    "punteggio": 40,
    "motivo": "Gestione merce in magazzino, solo parzialmente affine al tuo lavoro d'ufficio.",
    "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
-   "titolo": "COMMERCIAL TRAINING MANAGER",
-   "azienda": "Wyser",
-   "luogo": "Treviso, Veneto, Italy",
-   "url": "https://www.linkedin.com/jobs/view/4495164373",
-   "data": "2026-12-02",
-   "fonte": "LinkedIn",
-   "testo": "Il nostro Cliente, rappresentativa azienda operante nel settore dei sistemi di refrigerazione professionali, ci ha incaricato di ricercare:\n COMMERCIAL TRAINING MANAGER \n Principali Responsabilità \n ·      Il/La Candidato/a avrà il compito di supportare lo sviluppo delle reti di vendita Italia ed estero (distributori e rete vendita dell’azienda), attraverso attività di formazione, sales enablement, accompagnamento al cambiamento, favorendo l’adozione di nuovi processi, modelli commerciali e strumenti digitali.\n ·      Sarà suo compito diffondere e far adottare in modo concreto alla rete di vendita conoscenze, metodologie, processi e strumenti commerciali, trasformando la strategia aziendale in competenze operative, comportamenti e tool utilizzabili dalla rete vendita.\n ·      Tradurre strategia e know-how in progetti formativi su: processi di vendita, prodotti, applicazioni, casi d’uso, tecnologie. \n ·      Assicurare la corretta implementazione di processi, metodologie e best practice commerciali. \n ·      Supportare iniziative di Sales Training, Leadership Development e Digital Learning. \n ·      Favorire l’adozione di CRM, Academy e strumenti di Sales Enablement. \n ·      Creare contenuti e materiali formativi con team tecnici e sales. \n ·      Coordinare attività formative con la forza vendite nazionale e internazionale. \n ·      Misurare l’efficacia degli interventi tramite KPI di apprendimento, adozione e performance commerciale. \n Requisiti \n ·      Laurea o formazione",
-   "id": "commercialtrainingmanager|wyser|treviso",
-   "prima_vista": "2026-12-04",
-   "protette": false,
-   "punteggio": 40,
-   "motivo": "Training manager è parzialmente affine, ma richiede capacità di formazione e inglese avanzato.",
-   "richiede_inglese": true,
    "punteggio_ai": true
   },
   {
@@ -2952,22 +2856,6 @@
    "punteggio_ai": true
   },
   {
-   "titolo": "INTERNATIONAL SALES DIRECTOR – GATE AUTOMATION – TREVISO",
-   "azienda": "MODULO Group",
-   "luogo": "Treviso, Veneto, Italy",
-   "url": "https://www.linkedin.com/jobs/view/4495166455",
-   "data": "2026-12-02",
-   "fonte": "LinkedIn",
-   "testo": "",
-   "id": "internationalsalesdirectorgateautomationtreviso|modulogroup|treviso",
-   "prima_vista": "2026-12-04",
-   "protette": false,
-   "punteggio": 35,
-   "motivo": "Direzione vendite internazionali richiede esperienza manageriale e lingua avanzata.",
-   "richiede_inglese": true,
-   "punteggio_ai": true
-  },
-  {
    "titolo": "Junior Sales Development Representative",
    "azienda": "EOS Solutions",
    "luogo": "Treviso, VEN, Italy",
@@ -3044,22 +2932,6 @@
    "protette": false,
    "punteggio": 35,
    "motivo": "Attività di agente immobiliare è vendita esterna, poco affine al tuo ruolo di impiegata commerciale.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
-   "titolo": "Contabile Senior e Junior",
-   "azienda": "CST LOGISTICA TRASPORTI",
-   "luogo": "Scorzè, Veneto, Italy",
-   "url": "https://www.linkedin.com/jobs/view/4497633119",
-   "data": "2026-12-02",
-   "fonte": "LinkedIn",
-   "testo": "CST Logistica Trasporti, realtà storica e riconosciuta a livello nazionale nella gestione integrata dei trasporti e della logistica, ricerca una figura di Contabile Senior e di Contabile Junior per ampliamento del proprio organico.\n Le figure professionali saranno inserite nell’Ufficio Amministrazione Contabilità e Tesoreria e si occuperanno delle diverse attività deputate ad ogni profilo per tutte le società del Gruppo.\n RESPONSABILITA' PRINCIPALI \n Contabile Senior \n Gestione visti fatture passive per procedere ai pagamenti.\n Verifica corrispondenza registri IVA-SdI.\n Predisposizione liquidazioni IVA.\n Predisposizione mod. Intrastat.\n Registrazione delle dichiarazioni d’intento ricevute.\n Calcolo delle ritenute d’acconto lavoratori autonomi.\n Calcolo bollo su fatture elettroniche.\n Tenuta e stampa registri contabili obbligatori.\n Emissione di fatture attive infragruppo e invio allo SdI.\n Registrazione delle scritture contabili (costo del personale, pagamenti tramite mod. F24, acquisto e vendita cespiti, stanziamenti di fine anno).\n Quadratura costo del personale.\n Predisposizione documentazione richiesta da organi di controllo esterni.\n Monitoraggio delle scadenze normative e fiscali garantendone il puntuale adempimento.\n Contabile Junior \n Gestione anagrafiche clienti e fornitori.\n Smistamento fatture passive agli uffici competenti per verifica e visto.\n Registrazione delle fatture passive (per la maggior parte Italia, ma anche UE e extra UE).\n Certificazione vettori.\n Mon",
-   "id": "contabileseniorejunior|cstlogisticatrasporti|scorze",
-   "prima_vista": "2026-12-03",
-   "protette": false,
-   "punteggio": 30,
-   "motivo": "Il ruolo è contabile, poco legato a ordini o acquisti, ma la tua esperienza amministrativa è utile.",
    "richiede_inglese": false,
    "punteggio_ai": true
   },
@@ -4248,22 +4120,6 @@
    "punteggio_ai": true
   },
   {
-   "titolo": "SENIOR BUYER - Macchinari ed Impianti industriali",
-   "azienda": "Michael Page",
-   "luogo": "Treviso, Veneto, Italy",
-   "url": "https://www.linkedin.com/jobs/view/4495417221",
-   "data": "2026-12-02",
-   "fonte": "LinkedIn",
-   "testo": "",
-   "id": "seniorbuyermacchinariedimpiantiindustriali|michaelpage|treviso",
-   "prima_vista": "2026-12-08",
-   "protette": false,
-   "punteggio": 25,
-   "motivo": "Senior Buyer per macchinari richiede esperienza specifica e inglese avanzato, non corrisponde al tuo background.",
-   "richiede_inglese": true,
-   "punteggio_ai": true
-  },
-  {
    "titolo": "Informatore Scientifico del Farmaco (ISF)",
    "azienda": "Agaton",
    "luogo": "Treviso, Veneto, Italy",
@@ -4280,22 +4136,6 @@
    "punteggio_ai": true
   },
   {
-   "titolo": "Responsabile Operativo/a di Poliambulatorio",
-   "azienda": "Kairos spa",
-   "luogo": "Treviso, Veneto, Italy",
-   "url": "https://www.linkedin.com/jobs/view/4497695972",
-   "data": "2026-12-02",
-   "fonte": "LinkedIn",
-   "testo": "",
-   "id": "responsabileoperativoadipoliambulatorio|kairosspa|treviso",
-   "prima_vista": "2026-12-03",
-   "protette": false,
-   "punteggio": 20,
-   "motivo": "Responsabile di un poliambulatorio è più gestionale/clinico, non corrisponde al tuo profilo commerciale.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
    "titolo": "Agente di commercio professionista",
    "azienda": "Gianni Battagli",
    "luogo": "Treviso, Veneto, Italy",
@@ -4308,22 +4148,6 @@
    "protette": false,
    "punteggio": 20,
    "motivo": "Agente esterno, non è un ruolo d'ufficio interno.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
-   "titolo": "Agente di commercio, Moda e accessori",
-   "azienda": "OLIMPIAS GROUP S.R.L.",
-   "luogo": "Ponzano Veneto, Veneto, Italy",
-   "url": "https://www.linkedin.com/jobs/view/4495182984",
-   "data": "2026-12-02",
-   "fonte": "LinkedIn",
-   "testo": "",
-   "id": "agentedicommerciomodaeaccessori|olimpiasgroupsrl|ponzanoveneto",
-   "prima_vista": "2026-12-04",
-   "protette": false,
-   "punteggio": 20,
-   "motivo": "Agente di commercio esterno non è un ruolo d'ufficio per te.",
    "richiede_inglese": false,
    "punteggio_ai": true
   },
@@ -4372,22 +4196,6 @@
    "protette": false,
    "punteggio": 20,
    "motivo": "Pulizie ufficio, attività non legate al tuo profilo commerciale.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
-   "titolo": "Addetti Pulizia",
-   "azienda": "",
-   "luogo": "Treviso (TV)",
-   "url": "https://www.subito.it/offerte-lavoro/addetti-pulizia-treviso-670496977.htm",
-   "data": "2026-12-02",
-   "fonte": "Subito",
-   "testo": "Cercasi addette/addetti per pulizie di ufficio, aziende e case in zona Treviso e provincia.\n\nInviaci il tuo Cv a selezione@sarapulizie.it\n\nTi aspettiamo!\n04840630265",
-   "id": "https://www.subito.it/offerte-lavoro/addetti-pulizia-treviso-670496977.htm",
-   "prima_vista": "2026-12-04",
-   "protette": false,
-   "punteggio": 20,
-   "motivo": "Pulizie generiche, non in linea con la tua esperienza amministrativa.",
    "richiede_inglese": false,
    "punteggio_ai": true
   },
@@ -5304,22 +5112,6 @@
    "punteggio_ai": true
   },
   {
-   "titolo": "Venditore",
-   "azienda": "REMAX Casamia Belluno",
-   "luogo": "Treviso, Veneto, Italy",
-   "url": "https://www.linkedin.com/jobs/view/4495134796",
-   "data": "2026-12-02",
-   "fonte": "LinkedIn",
-   "testo": "",
-   "id": "venditore|remaxcasamiabelluno|treviso",
-   "prima_vista": "2026-12-03",
-   "protette": false,
-   "punteggio": 10,
-   "motivo": "Venditore esterno, lavoro sul campo, non è un ruolo d'ufficio adatto a te.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
    "titolo": "Addetto/a - Sicurezza/Vigilanza - Full Time 1 1",
    "azienda": "Iper La grande i",
    "luogo": "Treviso, Veneto, Italy",
@@ -6052,22 +5844,6 @@
    "protette": false,
    "punteggio": 0,
    "motivo": "Lavoro di estetista, non è un impiego d'ufficio.",
-   "richiede_inglese": false,
-   "punteggio_ai": true
-  },
-  {
-   "titolo": "Medico Veterinario - Medicina Interna - Treviso",
-   "azienda": "VetPartners Italy",
-   "luogo": "Treviso, Veneto, Italy",
-   "url": "https://www.linkedin.com/jobs/view/4486823962",
-   "data": "2026-12-02",
-   "fonte": "LinkedIn",
-   "testo": "",
-   "id": "medicoveterinariomedicinainternatreviso|vetpartnersitaly|treviso",
-   "prima_vista": "2026-12-05",
-   "protette": false,
-   "punteggio": 0,
-   "motivo": "Professione medica, non è un lavoro d'ufficio per te.",
    "richiede_inglese": false,
    "punteggio_ai": true
   },
